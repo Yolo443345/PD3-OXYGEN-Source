@@ -1,0 +1,32 @@
+{
+	"FileVersion": 3,
+	"Version": 2,
+	"VersionName": "2.0.0",
+	"FriendlyName": "Oxygen_Tanks",
+	"Description": "Oxygen Tank Retexture",
+	"Category": "Other",
+	"CreatedBy": "",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Plugins": [
+		{
+			"Name": "PDML",
+			"Enabled": true,
+			"SemVersion": "EA_0.1.3"
+		}
+	],
+	"ModAuthors": [
+		"Yolo & GamerrHours"
+	],
+	"ModPageURL": "https://modworkshop.net/mod/49029",
+	"EnabledByDefault": true,
+	"SemVersion": "2.0.0",
+	"ModEnvironment": "Client",
+	"ModLoaderVersion": "EA_0.1.3"
+}
